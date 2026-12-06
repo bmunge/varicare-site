@@ -1,6 +1,6 @@
 # varicare-site
 
-Static privacy, support and home pages for Varicare, served by GitHub Pages from `main`.
+Static privacy, support and home pages for Aftervein, served by GitHub Pages from `main`.
 Plain HTML and one stylesheet: no analytics, cookies, scripts or third-party fonts.
 
 The privacy page is generated from the app repo's `docs/launch/privacy-policy-draft.md` (shipped sections only).
