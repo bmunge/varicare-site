@@ -30,3 +30,4 @@ a { color: var(--link); }
 footer { margin-top: 3rem; padding-bottom: 2.5rem; border-top: 1px solid var(--rule); padding-top: 1rem; color: var(--ink-2); font-size: .95rem; }
 li + li { margin-top: .35rem; }
 .todo { background: #fff1a8; color: #1f1f1c; padding: 0 .2em; }
+.shot { display: block; width: min(18rem, 80%); height: auto; margin: 1.5rem auto; border: 1px solid var(--rule); border-radius: 2.2rem; }
