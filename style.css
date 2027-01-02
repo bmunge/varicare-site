@@ -31,3 +31,7 @@ footer { margin-top: 3rem; padding-bottom: 2.5rem; border-top: 1px solid var(--r
 li + li { margin-top: .35rem; }
 .todo { background: #fff1a8; color: #1f1f1c; padding: 0 .2em; }
 .shot { display: block; width: min(18rem, 80%); height: auto; margin: 1.5rem auto; border: 1px solid var(--rule); border-radius: 2.2rem; }
+.table { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; vertical-align: top; padding: .5rem .75rem .5rem 0; border-bottom: 1px solid var(--rule); font-weight: 400; }
+thead th { color: var(--ink-2); font-size: .95rem; }
